@@ -1,1 +1,1 @@
-![](https://cuhacking.com/img/logo_text.png)
+<img src="https://cuhacking.com/img/logo_text.png" width="48">
