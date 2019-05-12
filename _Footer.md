@@ -1,1 +1,1 @@
-<img src="https://cuhacking.com/img/logo_text.png" width="48">                             CUHacking Team!
+<img src="https://cuhacking.com/img/logo_text.png" width="48">                             cuHacking Team!
