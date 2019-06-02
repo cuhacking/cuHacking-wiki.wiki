@@ -7,7 +7,7 @@
 * * Please pay in CAD. All amounts in our sponsorship packages are in CAD.
 
 **3. What is the payment deadline for sponsoring cuHacking?**
-* * _**enter date here**_
+* * _**ENTER DATE HERE**_
 
 **4. In which format should we send our logos?**
 * * Please send all logos in PNG with a dimension of around 500x500 pixels or SVG.
@@ -22,7 +22,7 @@
 * * Yes! You can have items for hackers at your booth.
 
 **8. Where can I send the promotional items I would like to have at my booth**?
-* * Send these items at _**Enter where here**_
+* * Send these items at _**ENTER WHERE HERE**_
 
 **9. My team cannot make it, can I still sponsor cuHacking?**
 * * Yes! Feel free to send us promotional items or sponsor challenge and prizes for hackers.
@@ -41,10 +41,10 @@
 
 ### Longer FAQs:
 **1. Can I get more details about the add-on: run a workshop?**
-* * If <company> is interested in hosting an interactive workshop at our event, we'd offer this benefit for an additional 50. Workshops are a great opportunity to interact with the hackers and show what your company is all about. Running workshops which walk hackers through using a company product or API and challenging them to create a small project (which can be completed in a short period of time) is great for presenting your products. This may also make recruiting more effective; hackers which catch on to using your products quickly and who are interested in your line of work can make great co-op students or future employees.
+* * If _**COMPANY**_ is interested in hosting an interactive workshop at our event, we'd offer this benefit for an additional 50. Workshops are a great opportunity to interact with the hackers and show what your company is all about. Running workshops which walk hackers through using a company product or API and challenging them to create a small project (which can be completed in a short period of time) is great for presenting your products. This may also make recruiting more effective; hackers which catch on to using your products quickly and who are interested in your line of work can make great co-op students or future employees.
 
 **2. Can I get more details about the add-on: sponsored hacking room?**
-* * <company> can sponsor a hacking room for an additional 00. This would include a dedicated hacking classroom, located in the atrium of River Building (Richcraft Hall), which will be recognized as "Sponsored by <company>." If you choose to send mentors, you can use this room as your mentoring base, so hackers can ask for help on their projects from your team. This again is a great opportunity to see hackers at work and pick out potential co-op students.
+* * _**COMPANY**_ can sponsor a hacking room for an additional 00. This would include a dedicated hacking classroom, located in the atrium of River Building (Richcraft Hall), which will be recognized as "Sponsored by _**COMPANY**_." If you choose to send mentors, you can use this room as your mentoring base, so hackers can ask for help on their projects from your team. This again is a great opportunity to see hackers at work and pick out potential co-op students.
 
 **3. Would it be possible to pay via credit card?**
 * * Currently we only accept payment by cheque, e-transfer, and Paypal. Our finance team is looking into credit payments, so we will get back to you with more information about that as soon as we know.
