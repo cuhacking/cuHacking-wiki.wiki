@@ -2,6 +2,6 @@
 - [General Tips and Tricks](https://github.com/cuhacking/cuHacking-wiki/wiki/General-Tips-and-Tricks)
 - [Teams](https://github.com/cuhacking/cuHacking-wiki/wiki/Teams)
 - [Email Templates](https://github.com/cuhacking/cuHacking-wiki/wiki/Email-Templates)
-- [Tasks](https://github.com/cuhacking/cuHacking-wiki/wiki/Tasks)
+- [General Timeline](https://github.com/cuhacking/cuHacking-wiki/wiki/General-Timeline)
 - [Promotional Material](https://github.com/cuhacking/cuHacking-wiki/wiki/Promotional-Material)
 - [General FAQ](https://github.com/cuhacking/cuHacking-wiki/wiki/General-FAQ)
