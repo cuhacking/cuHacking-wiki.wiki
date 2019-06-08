@@ -1,4 +1,3 @@
-# Intro to Zoho Mail
 _Brief overview of how to log in and use Zoho Mail._
 
 ## Introduction
