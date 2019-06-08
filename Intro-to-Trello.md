@@ -3,6 +3,8 @@ _Brief overview into how to best use Trello + some tips so it’s effective for 
 ## Why use Trello?
 This year we want to use trello to help us track the minutiae of tasks that it takes to organize such a large event. We have about 30 organizers and we need some system to track who is assigned to what, and to ensure that no tasks fall between the cracks – as often happened last year.
 
+![image 8](https://user-images.githubusercontent.com/34174995/59148580-c5717880-89d8-11e9-8325-53178374c2ef.JPG)
+
 **Trello allows us to have a list of tasks for each cuHacking organizing team:**
 * coleads
 * design
@@ -29,9 +31,15 @@ Every team board has these five lists. The overall progress of a task should be 
 **Unideal:** todo –> ready –> in progress –> blocked –> in progress –> done
 
 ### todo
+
+![image 9](https://user-images.githubusercontent.com/34174995/59148597-ef2a9f80-89d8-11e9-90b4-0879df32196d.JPG)
+
 This list is where all tasks start initially. This should contain ideas and tasks that haven’t been fleshed out yet. Use this as a scratch pad to add tasks that occured to you, but you don’t have time to figure out what the scope / steps are just yet.
 
 ### ready
+
+![image 10](https://user-images.githubusercontent.com/34174995/59148606-1c774d80-89d9-11e9-9b21-b4c9322ee906.JPG)
+
 Once you have an idea of what a task entails you can add a description, checklist, maybe a deadline, links to files on google drive, and then add it to the **ready** list. At this point a task should be clearly defined and  should be ready to the either the progress list or blocked list.
 These are tasks that you can’t start yet because there are other tasks already in progress.
 Every task in this list **must** have a description as explained in the Descriptions section below.
@@ -39,19 +47,31 @@ Every task in this list **must** have a description as explained in the Descript
 * You can also assign team members and add labels as well
 
 ### blocked
+
+![image 11](https://user-images.githubusercontent.com/34174995/59148620-4597de00-89d9-11e9-9933-b5e689216393.JPG)
+
 If there is a task that cannot progress further, either because it is waiting for another task, or because of some issue, you can move it to the blocked list. This is not a good place for a task to be in. This allows us to see any issues as soon as they arise.
 
 Cards may move here only from the **ready** or **in progress** lists
 
 ### in progress
+
+![image 12](https://user-images.githubusercontent.com/34174995/59148621-46c90b00-89d9-11e9-87c8-20b0f19b1f50.JPG)
+
 These are all the tasks currently being worked on. You should make sure that every task has at least one person assigned to it; if you assign multiple people, make sure one person is responsible for the task completion.
 
 Cards here can move to either the **blocked** or **done** list. 
 
 ### done
+
+![image 13](https://user-images.githubusercontent.com/34174995/59148629-6102e900-89d9-11e9-8347-5f8bd30e0b7b.JPG)
+
 The ultimate goal of every task is to be placed in this list. Only move cards here once you are absolutely sure that every step of a task has been completed. The only cards that can move here are from the **in progress** list.
 
 ## Cards
+
+![image 14](https://user-images.githubusercontent.com/34174995/59148637-82fc6b80-89d9-11e9-88be-6cab8ebfe044.JPG)
+
 Each card should be a self-contained task. It may have dependencies with other tasks, but ideally tasks should not overlap; if two tasks overlap they can probably be merged into one task – _it might make more sense to have two smaller sub tasks cards rather than one._
 
 Each task should have all the information needed for your team members to know how to complete it, at least in the high-level. The title alone isn’t enough information for a task; if it is, then it should probably be a checklist item for a larger task.
@@ -99,12 +119,14 @@ Trello supports markdown syntax, which allows you to create headers, italicize /
 Checklists are one of my favourite features of trello. It _means to you_ can see the progress you’ve made on a task, as well as breaking down a task into simple + actionable steps.
 These checklists don’t have to be super complicated, and if you find that one checklist has many items, you can create a new checklist in the same card to break things down so they’re simpler to understand / follow. Below are examples of a **simple** and a **complex** checklist.
 
-You can create a checklist from the top-right panel in any card, shown below:
+![image 15](https://user-images.githubusercontent.com/34174995/59148665-c6ef7080-89d9-11e9-8a5a-9b9033b08ff8.JPG)
 
 ## Labels
+
 Labels allow you and your team members to visually see what types of tasks are on the board. You can create labels based on priority / urgency, type of task, or who is the task owner – the person responsible for the task getting done. It is up to each team to decide what labels work best for them.
 
 On the right you can see some example labels.
+![image 16](https://user-images.githubusercontent.com/34174995/59148673-e5ee0280-89d9-11e9-985f-1498d0442928.JPG)
 
 _Trello automatically sorts them by colour._
 
@@ -112,6 +134,9 @@ _Trello automatically sorts them by colour._
 You can create a label to signify when a task is done, as well as putting it in the **done** list. This a good way to confirm if a task is done.
 
 ## Comments
+
+![image 17](https://user-images.githubusercontent.com/34174995/59148674-e6869900-89d9-11e9-9fa9-99108c77e16c.JPG)
+
 Each card has an **Activity** section at the bottom sorted top-to-bottom by most recent first. I often find this cluttered, so to only show comments, you can select the **Hide Details** option on the left-hand side.
 
 You can **@name** other team members in a comment, this is especially useful if you have questions_ – though, it is often easier to use slack for longer conversations._
@@ -124,6 +149,9 @@ You can link your google drive to trello which allows you to browse and add goog
 You can find the **Get More Power-Ups** button below the top-right-hand side panel.
 
 This gives you quick access to files and ensures that files are not forgotten about and fall through the cracks.
+
+![image 18](https://user-images.githubusercontent.com/34174995/59148717-7593b100-89da-11e9-8281-fb205627f7ac.JPG)
+![image 19](https://user-images.githubusercontent.com/34174995/59148719-762c4780-89da-11e9-9026-ba3b08c2fdf5.JPG)
 
 _For more information on how to link google drive to trello, see this [website](https://help.trello.com/article/1032-using-the-google-drive-power-up)._
 
