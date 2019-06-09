@@ -1,3 +1,3 @@
-Link page for every team.
+_Link page for every team._
 
-so essentially every team has their own page and this page is what links them together.
+- [Home](https://github.com/cuhacking/cuHacking-wiki/wiki)
