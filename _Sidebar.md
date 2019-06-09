@@ -1,5 +1,5 @@
 - [Home](https://github.com/cuhacking/cuHacking-wiki/wiki)
-- [General Tips and Tricks](https://github.com/cuhacking/cuHacking-wiki/wiki/General-Tips-and-Tricks)
+- [Getting Started](https://github.com/cuhacking/cuHacking-wiki/wiki/Getting-Started)
 - [Teams](https://github.com/cuhacking/cuHacking-wiki/wiki/Teams)
 - [Email Templates](https://github.com/cuhacking/cuHacking-wiki/wiki/Email-Templates)
 - [General Timeline](https://github.com/cuhacking/cuHacking-wiki/wiki/General-Timeline)
