@@ -1,1 +1,1 @@
-TEST
+[Signature Template](https://github.com/cuhacking/cuHacking-wiki/wiki/Signatures)
