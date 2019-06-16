@@ -4,8 +4,7 @@ The Development Team (stylized as dev-team) is the largest team in the cuHacking
 
 Conventionally we handle the website that people see when visiting [cuhacking.com](https://cuhacking.com), however this year dev-team is creating a suite of applications to augment the hacker (and organizer) experience. Collectively these applications are dubbed *cuPlatform*.
 
-cuPlatform consists of the following
-(yes, we named them after pokémon)
+cuPlatform consists of the following (yes, we named them after pokémon):
 
 - [Snorlax]() - The main website: [cuhacking.com](https://cuhacking.com)
 - [Articuno]() - The live website (which will be at [live.cuhacking.com]())
@@ -18,7 +17,7 @@ The following chart describes how they depend on each other.
 
 We also use a variety of tools to help us get our job done.
 
-- [Mapbox](https://www.mapbox.com/ - Interactive Map API
+- [Mapbox](https://www.mapbox.com/) - Interactive Map API
 - [Mailchimp](https://mailchimp.com/) - Manage email lists and send mass emails
 - [Typeform](https://www.typeform.com/) - Creating custom forms and collecting information
 - [Google App Engine](https://cloud.google.com/appengine/) - Hosting web applications
