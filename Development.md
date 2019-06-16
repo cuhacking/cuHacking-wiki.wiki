@@ -25,9 +25,11 @@ We also use a variety of tools to help us get our job done.
 - [Firebase](https://firebase.google.com/) - Cloud Database
 
 ### Our Members
-**[Wal Wal](https://github.com/walsker)**
-[Nick Casey](https://github.com/MrNickCasey)
-[Derek Ellis](https://github.com/dellisd)
-[Ryan Ly](https://github.com/ryanlyrl)
-[Tejash Patel](https://github.com/tejash3402)
+**[Wal Wal](https://github.com/walsker)**  
+[Nick Casey](https://github.com/MrNickCasey)  
+[Derek Ellis](https://github.com/dellisd)  
+[Ryan Ly](https://github.com/ryanlyrl)  
+[Tejash Patel](https://github.com/tejash3402)  
 [Xander May](https://github.com/xmaayy)
+
+Questions, comments, or concerns about what we're developing? DM **Wal** through slack or email us at [development@cuhacking.com](development@cuhacking.com).
