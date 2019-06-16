@@ -15,6 +15,7 @@ cuPlatform consists of the following (yes, we named them after pokémon):
 The following chart describes how they depend on each other.
 ![cuPlatform Diagram](https://github.com/cuhacking/cuHacking-wiki/blob/master/images/cuPlatform%20Diagram.png)
 
+## Tools
 We also use a variety of tools to help us get our job done.
 
 - [Mapbox](https://www.mapbox.com/) - Interactive Map API
@@ -22,3 +23,11 @@ We also use a variety of tools to help us get our job done.
 - [Typeform](https://www.typeform.com/) - Creating custom forms and collecting information
 - [Google App Engine](https://cloud.google.com/appengine/) - Hosting web applications
 - [Firebase](https://firebase.google.com/) - Cloud Database
+
+### Our Members
+**[Wal Wal](https://github.com/walsker)**
+[Nick Casey](https://github.com/MrNickCasey)
+[Derek Ellis](https://github.com/dellisd)
+[Ryan Ly](https://github.com/ryanlyrl)
+[Tejash Patel](https://github.com/tejash3402)
+[Xander May](https://github.com/xmaayy)
