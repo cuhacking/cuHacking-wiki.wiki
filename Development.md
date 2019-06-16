@@ -1,4 +1,4 @@
-[Work in Progress]
+*[Work in Progress]*
 
 The Development Team (stylized as dev-team) is the largest team in the cuHacking organization. 
 
@@ -7,7 +7,7 @@ Conventionally we handle the website that people see when visiting [cuhacking.co
 cuPlatform consists of the following (yes, we named them after pokémon):
 
 - [Snorlax]() - The main website: [cuhacking.com](https://cuhacking.com)
-- [Articuno]() - The live website (which will be at [live.cuhacking.com]())
+- [Articuno]() - The live website: [live.cuhacking.com]()
 - [Latios & Latias]() - The iOS and Android apps respectively
 - [Magneton]() - Our API
 - [Ditto]() - The admin console
@@ -18,18 +18,21 @@ The following chart describes how they depend on each other.
 ## Tools
 We also use a variety of tools to help us get our job done.
 
-- [Mapbox](https://www.mapbox.com/) - Interactive Map API
-- [Mailchimp](https://mailchimp.com/) - Manage email lists and send mass emails
-- [Typeform](https://www.typeform.com/) - Creating custom forms and collecting information
-- [Google App Engine](https://cloud.google.com/appengine/) - Hosting web applications
-- [Firebase](https://firebase.google.com/) - Cloud Database
+- [Mapbox]() - Interactive Map API
+- [Mailchimp]() - Manage email lists and send mass emails
+- [Typeform]() - Creating custom forms and collecting information
+- [Google App Engine]() - Hosting web applications
+- [Firebase]() - Cloud Database
 
-### Our Members
-**[Wal Wal](https://github.com/walsker)**  
+## Our Members
+**[Wal Wal](https://github.com/walsker)** - Team Lead
+
 [Nick Casey](https://github.com/MrNickCasey)  
 [Derek Ellis](https://github.com/dellisd)  
 [Ryan Ly](https://github.com/ryanlyrl)  
 [Tejash Patel](https://github.com/tejash3402)  
 [Xander May](https://github.com/xmaayy)
+
+---
 
 Questions, comments, or concerns about what we're developing? DM **Wal** through slack or email us at [development@cuhacking.com](development@cuhacking.com).
