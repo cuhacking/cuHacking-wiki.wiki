@@ -1,12 +1,10 @@
-***Work in progress***
-
 **[project: Snorlax](https://github.com/cuhacking/cuHacking-website)**
 
 The [website](https://cuhacking.com) is where hackers get their impression of cuHacking. From here people will be able to decide if the event is good *before* the attend the event.
 
 Last year's website can be found at [2019.cuhacking.com](https://2019.cuhacking.com). It's repository can be found [here](https://github.com/cuhacking/cuHacking-website-2019).
 
-The sections below will be added into the site once they're complete (i.e. the schedule section will not be on the site until the event itinerary is finalized).
+The sections below will be added into the site once they're complete (for instance, the schedule section will not be on the site until the event itinerary is finalized).
 
 # Content
 The website is a single page web application that consists of sections, each with their own purpose.
