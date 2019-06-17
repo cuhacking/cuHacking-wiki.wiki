@@ -1,4 +1,4 @@
-**[Trello](https://trello.com/b/o52FiS07) | [Drive](https://drive.google.com/drive/u/1/folders/1xBj1YDiipa-J9ihSYq6gzjTS-NAtoSdJ)**  
+**[Trello](https://trello.com/b/o52FiS07) | [Drive](https://drive.google.com/drive/folders/1xBj1YDiipa-J9ihSYq6gzjTS-NAtoSdJ?usp=sharing)**
 
 ---
 The Development Team (stylized as dev-team) is the largest team in the cuHacking organization. 
