@@ -6,7 +6,7 @@ Conventionally we handle the website that people see when visiting [cuhacking.co
 
 cuPlatform consists of the following (yes, we named them after pokémon):
 
-- [Snorlax]() - The main website: [cuhacking.com](https://cuhacking.com)
+- [Snorlax](https://github.com/cuhacking/cuHacking-wiki/wiki/Website) - The main website: [cuhacking.com](https://cuhacking.com)
 - [Articuno]() - The live website: [live.cuhacking.com]()
 - [Latios & Latias]() - The iOS and Android apps respectively
 - [Magneton]() - Our API
