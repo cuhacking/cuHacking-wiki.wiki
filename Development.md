@@ -7,10 +7,10 @@ Conventionally we handle the website that people see when visiting [cuhacking.co
 cuPlatform consists of the following (yes, we named them after pokémon):
 
 - [Snorlax](https://github.com/cuhacking/cuHacking-wiki/wiki/Website) - The main website: [cuhacking.com](https://cuhacking.com)
-- [Articuno]() - The live website: [live.cuhacking.com]()
-- [Latios & Latias]() - The iOS and Android apps respectively
-- [Magneton]() - Our API
-- [Ditto]() - The admin console
+- [Articuno](https://github.com/cuhacking/cuHacking-wiki/wiki/Live-Website) - The live website: [live.cuhacking.com](https://live.cuhacking.com)
+- [Latios & Latias](https://github.com/cuhacking/cuHacking-wiki/wiki/Mobile-App) - The iOS and Android apps respectively
+- [Magneton](https://github.com/cuhacking/cuHacking-wiki/wiki/Application-Server) - Our API
+- [Ditto](https://github.com/cuhacking/cuHacking-wiki/wiki/Admin-Console) - The admin console
 
 The following chart describes how they depend on each other.
 ![cuPlatform Diagram](https://github.com/cuhacking/cuHacking-wiki/blob/master/images/cuPlatform%20Diagram.png)
