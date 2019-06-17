@@ -35,4 +35,4 @@ We also use a variety of tools to help us get our job done.
 
 ---
 
-Questions, comments, or concerns about what we're developing? DM **Wal** through slack or email us at [development@cuhacking.com](development@cuhacking.com).
+Questions, comments, or concerns about what we're developing? Mention **Wal (@wal [dev lead])** through slack or email us at [development@cuhacking.com](development@cuhacking.com).
