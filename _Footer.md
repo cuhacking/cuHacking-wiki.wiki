@@ -1,1 +1,1 @@
-*Want to contribute to the wiki? Find out [how to wiki](https://github.com/cuhacking/cuHacking-wiki/wiki/How-to-Wiki%3F) first.*  
+***Want to contribute to the wiki? Find out [how to wiki](https://github.com/cuhacking/cuHacking-wiki/wiki/How-to-Wiki%3F) first.***
