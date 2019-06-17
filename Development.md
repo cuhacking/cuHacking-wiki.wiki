@@ -1,3 +1,6 @@
+[Trello](https://trello.com/b/o52FiS07) | [Drive](https://drive.google.com/drive/u/1/folders/1xBj1YDiipa-J9ihSYq6gzjTS-NAtoSdJ)  
+
+---
 The Development Team (stylized as dev-team) is the largest team in the cuHacking organization. 
 
 Conventionally we handle the website that people see when visiting [cuhacking.com](https://cuhacking.com), however this year dev-team is creating a suite of applications to augment the hacker (and organizer) experience. Collectively these applications are dubbed *cuPlatform*.
