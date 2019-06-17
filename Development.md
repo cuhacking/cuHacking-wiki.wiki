@@ -1,5 +1,3 @@
-***Work in Progress***
-
 The Development Team (stylized as dev-team) is the largest team in the cuHacking organization. 
 
 Conventionally we handle the website that people see when visiting [cuhacking.com](https://cuhacking.com), however this year dev-team is creating a suite of applications to augment the hacker (and organizer) experience. Collectively these applications are dubbed *cuPlatform*.
@@ -23,6 +21,9 @@ We also use a variety of tools to help us get our job done.
 - [Typeform]() - Creating custom forms and collecting information
 - [Google App Engine]() - Hosting web applications
 - [Firebase]() - Cloud Database
+
+*[Internal access only]*  
+Find the credentials for these accounts [here](https://docs.google.com/document/d/1HE_BMwgbzj_IffZ8ulEDWLI2CZW6pwAkZVQ6i3GZqiw/edit?usp=sharing).
 
 ## Our Members
 **[Wal Wal](https://github.com/walsker)** - Team Lead
