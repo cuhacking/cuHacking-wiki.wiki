@@ -1,4 +1,4 @@
-*[Work in Progress]*
+***Work in Progress***
 
 The Development Team (stylized as dev-team) is the largest team in the cuHacking organization. 
 
