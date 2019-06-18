@@ -35,7 +35,7 @@ Find the credentials for these accounts [here](https://docs.google.com/document/
 [Derek Ellis](https://github.com/dellisd)  
 [Ryan Ly](https://github.com/ryanlyrl)  
 [Tejash Patel](https://github.com/tejash3402)  
-[Xander May](https://github.com/xmaayy)
+[Xander May](https://github.com/xmaayy)  
 [Santos Gagbegnon](https://github.com/santosgagbegnon)
 
 ---
