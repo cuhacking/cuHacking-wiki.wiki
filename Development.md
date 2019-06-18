@@ -21,9 +21,9 @@ We also use a variety of tools to help us get our job done.
 
 - [Mapbox](https://github.com/cuhacking/cuHacking-wiki/wiki/Map-Software) - Interactive Map API
 - [Mailchimp]() - Manage email lists and send mass emails
-- [Typeform]() - Creating custom forms and collecting information
-- [Google App Engine]() - Hosting web applications
-- [Firebase]() - Cloud Database
+- [Typeform](https://github.com/cuhacking/cuHacking-wiki/wiki/Typeform) - Creating custom forms and collecting information
+- [Google App Engine](https://github.com/cuhacking/cuHacking-wiki/wiki/Google-Cloud-Platform) - Hosting web applications
+- [Firebase](https://github.com/cuhacking/cuHacking-wiki/wiki/Google-Cloud-Platform) - Cloud Database
 
 *[Internal access only]*  
 Find the credentials for these accounts [here](https://docs.google.com/document/d/1HE_BMwgbzj_IffZ8ulEDWLI2CZW6pwAkZVQ6i3GZqiw/edit?usp=sharing).
@@ -36,6 +36,7 @@ Find the credentials for these accounts [here](https://docs.google.com/document/
 [Ryan Ly](https://github.com/ryanlyrl)  
 [Tejash Patel](https://github.com/tejash3402)  
 [Xander May](https://github.com/xmaayy)
+[Santos Gagbegnon](https://github.com/santosgagbegnon)
 
 ---
 
