@@ -1,6 +1,6 @@
 ***Work in progress***
 
-For our maps, there will be two main visual components: the basemap, and our custom building layers. The basemap will be used to display the general area around the building including campus, and other immediate surroundings. Our custom building layers will show the floor plans of our building (River Building?) and include labels for each room, and colour coding for various rooms to indicate what their use is, or if they are off limits. 
+For our maps, there will be two main visual components: the basemap, and our custom building layers. The basemap will be used to display the general area around the building including campus, and other immediate surroundings. Our custom building layers will show the floor plans of the River Building and include labels for each room, and colour coding for various rooms to indicate what their use is, or if they are off limits. 
 
 For the purposes of our map, we will [restrict the viewable area](https://docs.mapbox.com/mapbox-gl-js/example/restrict-bounds/) to just the Carleton campus.
 
