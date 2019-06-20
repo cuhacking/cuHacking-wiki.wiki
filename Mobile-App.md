@@ -1,5 +1,3 @@
-***Work in progress***
-
 **[project: Latios](https://github.com/cuhacking/cuHacking-iOS) | [project: Latias](https://github.com/cuhacking/cuHacking-android)**
 
 Latios and Latias create mobile gateways into the Dashboard. The app will use the bottom navigation pattern with an option for each of the major features listed below. 
