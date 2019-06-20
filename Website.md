@@ -10,7 +10,7 @@ The sections below will be added into the site once they're complete (for instan
 The website is a single page web application that consists of sections, each with their own purpose.
 
 ### Landing
-This is the first section the user sees when visiting the website. One glimpse at this section should establish the hackathon's style and theme, and should give the user an understanding of when and where the hackathon is taking place.
+This is the first section the user sees when visiting the website. One glimpse at this section should establish the hackathon's style and theme (i.e. particles using [particles.js](https://github.com/cuhacking/cuHacking-wiki/wiki/Particles.js)), and should give the user an understanding of when and where the hackathon is taking place.
 
 The user should also be able to input their email to be added to a mailing list for updates.
 
