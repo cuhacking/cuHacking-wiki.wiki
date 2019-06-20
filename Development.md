@@ -14,7 +14,8 @@ cuPlatform consists of the following (yes, we named them after pokémon):
 - [Ditto](https://github.com/cuhacking/cuHacking-wiki/wiki/Admin-Console) - The admin console
 
 The following chart describes how they depend on each other.
-![cuPlatform Diagram](https://github.com/cuhacking/cuHacking-wiki/blob/master/images/cuPlatform%20Diagram.png)
+
+![cuPlatform Diagram](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/cuPlatform-diagram.png)
 
 ## Tools
 We also use a variety of tools to help us get our job done.
