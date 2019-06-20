@@ -64,7 +64,7 @@ The reminder might just come in a fixed time, for the sake of less taps on the s
 
 # Map
 The map will be used to help attendees navigate the campus, and more specifically the River Building. The map will be constrained to the Carleton campus (i.e. panning will be limited to that area).
-Attribution to the data owners (FMP Carleton) will be provided alongside the existing attributions for Mapbox and Openstreetmap.
+Attribution to the data owners (FMP Carleton) will be provided alongside the existing attributions for [map software](https://github.com/cuhacking/cuHacking-wiki/wiki/Map-Software).
 
 ### River Building
 The map will feature the full floor plan of the River Building. All rooms will be marked with labels and colour. This includes all classrooms, offices, bathrooms, etc.
