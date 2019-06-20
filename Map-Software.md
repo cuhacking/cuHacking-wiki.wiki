@@ -22,19 +22,7 @@ Simple start guides:
 #### Selecting Floors
 
 Loading our floor layers is easy however we’d like to be able to select which floor we want to see the layout of. Unfortunately, there is no built-in way to do this Mapbox’s libraries, but it’s trivial to implement. 
-On each respective platform we just need to add some type of overlay on top of our map view. A stack of buttons that display each floor number, for example. We can then just [set up the buttons to show/hide layers](https://docs.mapbox.com/mapbox-gl-js/example/toggle-layers/) depending on which floor is selected. (As it turns out, this example shows exactly how the floor selection buttons can be implemented!)
-
-## [WIP] Labeling Upcoming Events (and other labeling things)
-
-As part of our GeoJson that defines our floor layout, we can include extra attributes that can be displayed as labels (such as room numbers), however this information is generally static. If we want to display dynamic label info, such as highlighting a room with an upcoming event, we can implement an API endpoint on the server (as part of the schedule/announcements API?) that simply returns a simple object describing the location of the room, its name, its floor, and the name/time of the event. This information can then be displayed as a [marker](https://docs.mapbox.com/help/tutorials/markers/). (Our marker might only contain text, not necessarily an image icon).
-
-Mapbox handles all label drawing for us, so when we display our “featured” marker on top of our data layers we don’t have to worry about any text overlap. Mapbox will draw it in a way so that all labels are readable without overlap.
-
-## [WIP] Other Interactive Components
-
-Other than being able to zoom and pan around the map, it would be nice to allow the user to tap/click on rooms on the map to view a popup showing more information, such as upcoming events in that room, or any other details.
-
-[Maps can be set up to handle on click events](https://docs.mapbox.com/mapbox-gl-js/example/polygon-popup-on-click/).
+On each respective platform we just need to add some type of overlay on top of our map view. A stack of buttons that display each floor number, for example. We can then just [set up the buttons to show/hide layers](https://docs.mapbox.com/mapbox-gl-js/example/toggle-layers/) depending on which floor is selected.
 
 ## Styling
 
@@ -42,3 +30,17 @@ Our basemaps will use either a [light or dark theme](https://www.mapbox.com/maps
 
 Our custom layers will be featured on top and can feature more colours. What types of colours we’ll use will determine on the identity package produced by the design team at a later time.
 These styles can be applied uniformly across all platforms using built-in functions (themes are expressed as Json) so there won’t be any extra work needed to style our maps.
+
+# Development Notes
+
+### Labeling Upcoming Events (and other labeling things)
+
+As part of our GeoJson that defines our floor layout, we can include extra attributes that can be displayed as labels (such as room numbers), however this information is generally static. If we want to display dynamic label info, such as highlighting a room with an upcoming event, we can implement an API endpoint on the server (as part of the schedule/announcements API?) that simply returns a simple object describing the location of the room, its name, its floor, and the name/time of the event. This information can then be displayed as a [marker](https://docs.mapbox.com/help/tutorials/markers/). (Our marker might only contain text, not necessarily an image icon).
+
+Mapbox handles all label drawing for us, so when we display our “featured” marker on top of our data layers we don’t have to worry about any text overlap. Mapbox will draw it in a way so that all labels are readable without overlap.
+
+### Other Interactive Components
+
+Other than being able to zoom and pan around the map, it would be nice to allow the user to tap/click on rooms on the map to view a popup showing more information, such as upcoming events in that room, or any other details.
+
+[Maps can be set up to handle on click events](https://docs.mapbox.com/mapbox-gl-js/example/polygon-popup-on-click/).
