@@ -118,3 +118,14 @@ The settings screen can also contain a link to the cuPlatform’s privacy policy
 The app will have a built-in dark mode. All components of the app will be darkened if possible. This includes the map (a dark basemap will be used), but does not include the QR codes since they require the data to be black. Most colours should be slightly different for the dark mode in order to maintain appropriate and accessible contrast ratios.
 
 On compatible systems (Android Q, iOS 13) dark mode will, by default, be governed by the system setting for dark mode. For all users, manual toggles between light and dark will be provided.
+
+---
+An extra thing to think about.
+
+# Feature Rollout
+A staged feature rollout could be put in place to help build hype for the hackathon leading up to it. We can consider publishing the app roughly a week beforehand containing only the Information Screen described above which has all the must-know info about the hackathon. The Schedule and Map screens can be present in the bottom navigation bar, but when viewed a simple message is displayed saying “Check back later!” (or something like that).
+
+During the course of the week, these features can be enabled remotely. All features should be present in the app when it is first launched, but simply disabled by a remote flag. This ensures that we don’t have to handle the mess of publishing updates to the app (especially on iOS). The map could be the next feature revealed, followed by the Schedule closer to the event.
+
+Display banner when the app is open - but no push notifications. 
+
