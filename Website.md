@@ -1,6 +1,6 @@
 **[project: Snorlax](https://github.com/cuhacking/cuHacking-website)**
 
-The [website](https://cuhacking.com) is where hackers get their impression of cuHacking. From here people will be able to decide if the event is good *before* the attend the event.
+The [website](https://cuhacking.com) is where hackers get their first impression of cuHacking. From here people will be able to decide if the event is good *before* the attend the event.
 
 Last year's website can be found at [2019.cuhacking.com](https://2019.cuhacking.com). It's repository can be found [here](https://github.com/cuhacking/cuHacking-website-2019).
 
