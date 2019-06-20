@@ -106,7 +106,9 @@ We can also use the QR codes as “user profile icons”. When the user is signe
 If an organizer signs into the app, the user profile screen will be replaced with a QR code scanner for scanning hacker codes.
  
 When this screen is opened, the user will be prompted to select an event that they are scanning for (i.e. which meal, or other event that requires QR codes to be scanned). Once this is selected, they will be ready to scan QR codes.
+
 The screen will display a live view of the camera with a highlighted area in the center to help guide the user to place the QR code being scanned. Once the QR code has been detected, a progress bar will be displayed followed by a green indicator (a checkmark or something) indicating success/approval, or a red indicator (an X) along with a message detailing what went wrong (internet connection problem? Already got food? Not registered for a workshop? Whatever it is). 
+
 Special care should be made to ensure that this process is as fast as possible. We may consider a buffered approach to updating the database, or other ways to optimize the speed of QR code scanning (specifically the “approval” part).
 
 # App Settings
