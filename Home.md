@@ -1,6 +1,8 @@
 Welcome to cuHacking!
 
-This wiki is a hub for members of the organization. Here you'll find explanations of how each team operates, and guides on all the tools we use to organize ourselves. We use [Google Drive](https://drive.google.com/drive/folders/1Iqr9PwGLgb-TdP51RtM_up57HBNuIAT4?usp=sharing) to share all of our files and documents and [Trello](https://trello.com/cuhacking2020) to manage our tasks within teams.
+This wiki is a hub for members of the organization. Here you'll find explanations of how each team operates, and any other information pertinent to the creation of the hackathon.
+
+We use [Google Drive](https://drive.google.com/drive/folders/1Iqr9PwGLgb-TdP51RtM_up57HBNuIAT4?usp=sharing) to share all of our files and documents and [Trello](https://trello.com/cuhacking2020) to manage our tasks within teams.
 
 *New to the team? Check out how to [get started](https://github.com/cuhacking/cuHacking-wiki/wiki/Getting-Started) here.*
 
