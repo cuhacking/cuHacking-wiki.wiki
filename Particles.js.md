@@ -10,4 +10,4 @@ Particle.js uses an HTML canvas for all the wonderful things it does. Generally,
 Unfortunately, polygon masks (which we don't use at the time of writing) are not supported by any version of Internet Explorer due to their reliance on more complicated SVG functions that IE does not support. 
 
 # Particles in React
-Before April 2019, it was possible, but *far from straightforward* to use Particle.js in a React application. Thankfully, Particle.js was ported into a npm package for react: [react-particles-js](https://github.com/Wufe/react-particles-js). 
+Before April 2019, it was possible but *far from straightforward* to use Particle.js in a React application. Thankfully, Particle.js was ported into a npm package for react: [react-particles-js](https://github.com/Wufe/react-particles-js). 
