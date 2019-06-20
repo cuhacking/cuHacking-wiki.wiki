@@ -5,6 +5,8 @@ The Development Team (stylized as dev-team) is the largest team in the cuHacking
 
 Conventionally we handle the website that people see when visiting [cuhacking.com](https://cuhacking.com), however this year dev-team is creating a suite of services to augment the hacker (and organizer) experience. Collectively these services are dubbed *cuPlatform*.
 
+*Want to contribute to our code? Be sure to read our [guidelines](https://github.com/cuhacking/cuHacking-wiki/wiki/Coding-Guidelines) first.*
+
 cuPlatform consists of the following (yes, we named them after pokémon):
 
 - [Snorlax](https://github.com/cuhacking/cuHacking-wiki/wiki/Website) - The main website: [cuhacking.com](https://cuhacking.com)
