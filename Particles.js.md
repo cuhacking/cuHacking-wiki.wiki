@@ -7,4 +7,4 @@ Before using Particles.js in a project, it's encouraged that you to read over th
 # Browser Compatibility
 Particle.js uses an HTML canvas for all the wonderful things it does. Generally, as long as a browser supports a basic HTML canvas - then it should be compatible. At the time of writing, the only browser that should be completely incompatible is IE 6, 7, 8. For more up to date information on canvas support, [take a look at this](https://caniuse.com/#feat=canvas).
 
-Unfortunately, polygon masks (which we don't use at time of writing) are not supported by any version of Internet Explorer due to their reliance on more complicated SVG functions that IE does not support. 
+Unfortunately, polygon masks (which we don't use at the time of writing) are not supported by any version of Internet Explorer due to their reliance on more complicated SVG functions that IE does not support. 
