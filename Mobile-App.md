@@ -38,7 +38,7 @@ When the user first launches the app, a card can be displayed with some of the b
 # Schedule
 The schedule is another top level destination which displays the schedule of all events/activities/workshops that occur over the duration of the hackathon. It will display in a method similar to Google Calendar's schedule view:
 
-*Image*
+![Schedule Layout Image](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/schedule-layout.png)
 
 #### Development Note
 There are three potential designs we should consider for this screen:
@@ -49,7 +49,7 @@ There are three potential designs we should consider for this screen:
 
 **Calendar Layout** - In this view, time is displayed vertically and linearly. Each event is displayed as a box that extends for its duration. This is similar to the “Day” layout in Google Calendar, as well as the layout used on cuHacking 2019’s website. It should be noted that this would be the most difficult to implement... but perhaps also the most intuitive.
 
-*Image*
+![Calendar Layout Image](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/calendar-layout.png)
 
 We're starting with the Schedule Layout, as it's the easiest. If we have more time we can explore the others.
 
