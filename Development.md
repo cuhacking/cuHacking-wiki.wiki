@@ -23,7 +23,7 @@ The following chart describes how they depend on each other.
 We also use a variety of tools to help us get our job done.
 
 - [Mapbox](https://github.com/cuhacking/cuHacking-wiki/wiki/Map-Software) - Interactive Map API
-- [Mailchimp]() - Manage email lists and send mass emails
+- [Mailchimp]() - Manage email lists and automate emails
 - [Typeform](https://github.com/cuhacking/cuHacking-wiki/wiki/Typeform) - Creating custom forms and collecting information
 - [Google App Engine](https://github.com/cuhacking/cuHacking-wiki/wiki/Google-Cloud-Platform) - Hosting web applications
 - [Firebase](https://github.com/cuhacking/cuHacking-wiki/wiki/Google-Cloud-Platform) - Cloud Database
