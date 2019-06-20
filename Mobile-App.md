@@ -85,3 +85,36 @@ We can dynamically update the labels displayed for each room based on upcoming o
 The user profile is also a top-level destination, but will not be included in the bottom navigation bar. Instead, it will be provided as a dedicated icon in the top right hand side of the screen as part of the app’s toolbar.
 
 When the user first launches the app, they will be prompted by an onboarding overlay which lets them know that they can and should sign in to their cuHacking account to unlock all of the app’s features. (such as food alerts, and other things).
+
+### [WIP] Before Authentication
+When the user interacts with the User Profile menu item before authenticating, a dialog (either modal or fullscreen, depending on design) will popup asking them to sign in. The sign in screen will be pretty simple simply featuring a username and password field, a “sign in” button, and a “forgot password” link. A “create account” button could also be provided for walk-in attendees.. Note: Single-use login emails for walk-ins
+
+Ideally, we will be able to integrate the sign in feature with the corresponding platform’s autocomplete or authentication systems which will make the sign in process easier.
+
+One idea was to offer one-time email sign in links. The sign in screen could also display a button to obtain one of these by allowing the user to simply enter their email.
+
+### After Authentication
+After the user has authenticated, all future interactions with the user profile menu item will open up a full screen detail page for the user.
+
+It will prominently feature the user’s QR code which will make it easy for the user to access their QR code whenever they need to be scanned. It will also contain simple information about the user such as their name, school, program, and food group colour. The layout will be similar to what a “Contact” looks like in your favourite contacts app.
+
+If dark mode is enabled, the user’s QR code will still need to be displayed as black with a white background due to the way QR codes work.
+
+We can also use the QR codes as “user profile icons”. When the user is signed in, the user profile menu item’s icon can be replaced with their QR code. This is similar to how many services offer randomly generated default profile pictures. (This also allows for some neat transition animations on Android…)
+
+# Organizer Features
+If an organizer signs into the app, the user profile screen will be replaced with a QR code scanner for scanning hacker codes.
+ 
+When this screen is opened, the user will be prompted to select an event that they are scanning for (i.e. which meal, or other event that requires QR codes to be scanned). Once this is selected, they will be ready to scan QR codes.
+The screen will display a live view of the camera with a highlighted area in the center to help guide the user to place the QR code being scanned. Once the QR code has been detected, a progress bar will be displayed followed by a green indicator (a checkmark or something) indicating success/approval, or a red indicator (an X) along with a message detailing what went wrong (internet connection problem? Already got food? Not registered for a workshop? Whatever it is). 
+Special care should be made to ensure that this process is as fast as possible. We may consider a buffered approach to updating the database, or other ways to optimize the speed of QR code scanning (specifically the “approval” part).
+
+# App Settings
+The settings screen in the app will have toggles for a few parts of the app’s functionality. These will include a manual toggle for light/dark mode (if the user’s system doesn’t have support for it) as well as an opt-in/out toggle for anonymous analytics collection. There will also be a set of options for notifications for announcements (all types) and locally set event reminders.
+
+The settings screen can also contain a link to the cuPlatform’s privacy policy, license notices for the open source libraries used in making the app, the app version, or any other “technical” information we want to include.
+
+### Dark Mode
+The app will have a built-in dark mode. All components of the app will be darkened if possible. This includes the map (a dark basemap will be used), but does not include the QR codes since they require the data to be black. Most colours should be slightly different for the dark mode in order to maintain appropriate and accessible contrast ratios.
+
+On compatible systems (Android Q, iOS 13) dark mode will, by default, be governed by the system setting for dark mode. For all users, manual toggles between light and dark will be provided.
