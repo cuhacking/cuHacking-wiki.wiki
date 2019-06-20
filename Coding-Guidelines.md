@@ -20,7 +20,7 @@ Some other cool extensions
 Fonts
 - [FiraCode](https://github.com/tonsky/FiraCode)
 
-GitHub
+# GitHub
 
 We use GitHub to manage the version of our code. It is essential that everyone is clear on how we use git so that our commit history is clean and legible. 
 
