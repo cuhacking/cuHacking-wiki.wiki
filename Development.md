@@ -7,7 +7,7 @@ Conventionally we handle the website that people see when visiting [cuhacking.co
 
 *Want to contribute to our code? Be sure to read our [guidelines](https://github.com/cuhacking/cuHacking-wiki/wiki/Coding-Guidelines) first.*
 
-cuPlatform consists of the following (yes, we named them after pokémon):
+cuPlatform consists of the following (yes, we named them after Pokémon):
 
 - [Snorlax](https://github.com/cuhacking/cuHacking-wiki/wiki/Website) - The main website: [cuhacking.com](https://cuhacking.com)
 - [Articuno](https://github.com/cuhacking/cuHacking-wiki/wiki/Dashboard) - The dashboard: [live.cuhacking.com](https://live.cuhacking.com)
