@@ -9,3 +9,5 @@ Check out our "How to:" guides to learn about the different tools we use to orga
 - [How to: Trello](https://github.com/cuhacking/cuHacking-wiki/wiki/How-to:-Trello)
 - [How to: Wiki](https://github.com/cuhacking/cuHacking-wiki/wiki/How-to:-Wiki)
 - [How to: Zoho](https://github.com/cuhacking/cuHacking-wiki/wiki/How-to:-Zoho)
+
+The cuHacking organization is comprised of seven teams, each [with their own responsibilities]().
