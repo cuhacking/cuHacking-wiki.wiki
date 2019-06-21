@@ -1,5 +1,6 @@
 **[project: Articuno]()**
 
+---
 The dashboard available at [https://live.cuhacking.com](https://live.cuhacking.com) is a subdomain of cuHacking website. From here hackers can take advantage of a few additional services provided by the hackathon including a history of past announcements and an interactive map of the location.
 
 This dashboard should be available a few weeks before the hackathon starts.
