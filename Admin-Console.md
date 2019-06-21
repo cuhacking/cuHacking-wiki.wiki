@@ -1,3 +1,4 @@
-`Work in progress`
-
 **[project: Ditto]()**
+
+---
+`Work in progress`
