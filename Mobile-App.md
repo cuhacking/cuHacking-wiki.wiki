@@ -1,5 +1,6 @@
 **[project: Latios](https://github.com/cuhacking/cuHacking-iOS) | [project: Latias](https://github.com/cuhacking/cuHacking-android)**
 
+---
 Latios and Latias create mobile gateways into the Dashboard. The app will use the bottom navigation pattern with an option for each of the major features listed below. 
 
 Design-wise, the app will follow its appropriate design guidelines for each platform (Material on Android, Human Interface Guidelines on iOS) but branded appropriately for cuHacking. This refers to the specific components used as well as specific textures/shapes. The general structure will be the same between both apps.
