@@ -8,7 +8,7 @@ This year we want to use trello to help us track the minutiae of tasks that it t
 **Trello allows us to have a list of tasks for each cuHacking organizing team:**
 * coleads
 * design
-* development
+* dev-team
 * hacker experience
 * logistics
 * marketing
