@@ -1,7 +1,30 @@
 ***Work in progress***
 
-Some notes by Wal:
-- Links break really easily with github wiki. Don't change a page name if you don't have to
+This wiki was made so that the cuHacking organization could have one central source of knowledge. Although it may be daunting editing the wiki isn't hard, and it's actually encouraged! The more people contributing to the knowledge base, the better.
+
+# Markdown
+The wiki uses [Markdown](https://commonmark.org/help/) to process its pages. Please learn how to write in Markdown before you begin editing (again, it isn't hard).
+
+# Images
+Using GitHub wiki comes with slight downsides. To display a local image (or any other local files, such as PDFs) in your markdown, it needs to be hosted online. The easiest way to do that is to upload it to the wiki itself! It can be done in a couple of easy steps.
+1. Upload your file to the wiki's repository
+    - Go to [this link](https://github.com/cuhacking/cuHacking-wiki/tree/master/resources)
+    - On this page you'll see a button labeled `Upload files` between `Create new file` and `Find file`.
+      ![Upload Page](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/repo-page.png)
+    - Once that's clicked, press `choose your files` to upload your files    
+      ![Upload Page](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/upload-page.png)
+
+    - Label your commit with the following template: `Upload file1.png, file2.png, file3.pdf`
+    - Press `Commit changes`
+2. Get the link to your image
+    - Head back to [this page](https://github.com/cuhacking/cuHacking-wiki/tree/master/resources)
+    - Click on your uploaded file
+    - Copy the URL from the address bar
+3. Use your image!
+    - Anywhere in the wiki, include your image using Markdown, like this: `![my image](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/myImage.png`
+
+# Gotchas
+- Links break really easily with GitHub wiki. Don't change a page name if you don't have to, and don't change resource file names either
 - The wiki is a place for guides and explanations, not brainstorming and information holding
-  - If you have some information people need to collaborate on, put it in a google doc and link it from the wiki
+  - If you have some information people need to collaborate on, put it in a google doc and link to it from the wiki
 - Don't nest pages more than one click from a page in the sidebar. There's no sitemap so it becomes difficult to go back and forth
