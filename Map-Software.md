@@ -2,7 +2,7 @@ For our maps, there will be two main visual components: the basemap, and our cus
 
 For the purposes of our map, we will [restrict the viewable area](https://docs.mapbox.com/mapbox-gl-js/example/restrict-bounds/) to just the Carleton campus.
 
-# Mapbox
+# [Mapbox](https://www.mapbox.com/)
 
 Mapbox produces various tools and open source libraries for creating and displaying Map data. For the web, they publish the open source [Mapbox GL JS](https://docs.mapbox.com/mapbox-gl-js/overview/) ([Github repo](https://github.com/mapbox/mapbox-gl-js)) library for displaying maps. They also provide similar open source SDKs for [Android](https://docs.mapbox.com/android/maps/overview/) and [iOS](https://docs.mapbox.com/ios/maps/overview/).
 
