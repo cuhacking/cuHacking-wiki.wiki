@@ -1,5 +1,3 @@
-***Work in Progress***
-
 **Welcome to the team!** 
 
 The cuHacking organization is an official CUSA club. Please take some time to read our [constitution](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/constitution.pdf).
