@@ -1,5 +1,3 @@
-***Work in progress***
-
 This wiki was made so that the cuHacking organization could have one central source of knowledge. Although it may be daunting editing the wiki isn't hard, and it's actually encouraged! The more people contributing to the knowledge base, the better.
 
 # Markdown
