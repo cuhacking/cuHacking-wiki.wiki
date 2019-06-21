@@ -101,19 +101,21 @@ Trello supports markdown syntax, which allows you to create headers, italicize /
 
 `## Header 2`
 
-`**bold text** –> bold text`
+`**bold text**` –> **bold text**
 
-`_itaicized text_ –> italicized text`
+`_itaicized text_` –> _italicized text_
 
-`[this is a link](https://cuhacking.com) –> this is a link`
-
-`- this is a bullet point`
-
-`  - this is an indented bullet point [2 spaces for each level of indentation]`
+`[this is a link](https://cuhacking.com)` –> [this is a link](https://cuhacking.com)
+```
+- this is a bullet point
+  - this is an indented bullet point [2 spaces for each level of indentation]
+```
 
 `1. This is a numbered bullet point`
 
 `2. This is the second element in the numbered list`
+
+Check out the [Markdown Reference](https://commonmark.org/help/) find out more Markdown tricks!
 
 ## Checklists
 Checklists are one of my favourite features of trello. It _means to you_ can see the progress you’ve made on a task, as well as breaking down a task into simple + actionable steps.
