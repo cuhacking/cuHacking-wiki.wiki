@@ -8,7 +8,7 @@ We use [Google Drive](https://drive.google.com/drive/folders/1Iqr9PwGLgb-TdP51Rt
 
 # Teams
 
-The cuHacking organization is lead by two [Co-leads](https://github.com/cuhacking/cuHacking-wiki/wiki/Coleads), and is compromised of seven teams. Click on the team name below to find out what they do.
+The cuHacking organization is lead by two [Co-leads](https://github.com/cuhacking/cuHacking-wiki/wiki/Coleads), and is comprised of seven teams. You can [find out what they do](), or you can click on an individual team's page below.
 
 [Design](https://github.com/cuhacking/cuHacking-wiki/wiki/Design)  
 [Development](https://github.com/cuhacking/cuHacking-wiki/wiki/Development)  
