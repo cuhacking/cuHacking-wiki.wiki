@@ -2,7 +2,7 @@
 
 **Welcome to the team!** 
 
-The cuHacking organization is an official CUSA club. Please take some time to read our [constitution]().
+The cuHacking organization is an official CUSA club. Please take some time to read our [constitution](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/constitution.pdf).
 
 Check out our "How to:" guides to learn about the different tools we use to organize ourselves.
 - [How to: Slack](https://github.com/cuhacking/cuHacking-wiki/wiki/How-to:-Slack)
