@@ -30,7 +30,9 @@ Below are links for essential skills to git.
 - [How to make a proper commit](https://chris.beams.io/posts/git-commit/)
 
 ### Pull Requests
-Making an effective PR is crucial for the team's understanding of everyone's changes. A PR should follow the template below.
+Making an effective PR is crucial for the team's understanding of everyone's changes. These descriptions should be meticulous- down the commands that you run. Pretend that the person testing the PR doesn't know how to use a computer.
+
+A PR should follow the template below.
 
 ```
 # Feature
