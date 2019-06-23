@@ -22,7 +22,8 @@ Using GitHub wiki comes with slight downsides. To display a local image (or any 
     - Once that's clicked, press `choose your files` to upload your files    
       ![Upload Page](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/upload-page.png)
 
-    - Label your commit with the following template: `Upload file1.png, file2.png, file3.pdf`
+    - Label your commit with the the format `Upload file1.png, file2.png, file3.pdf` or `Upload <the reason of your upload>`
+      - Note that it says `Upload` and not `Uploaded`. It's standard commit format to write in the imperative tense/mood
     - Press `Commit changes`
 2. Get the link to your image
     - Head back to [this page](https://github.com/cuhacking/cuHacking-wiki/tree/master/resources)
