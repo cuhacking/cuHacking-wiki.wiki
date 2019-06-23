@@ -1,8 +1,6 @@
-`Work in progress`
-
 *Brief overview into how to best use Slack + some tips so it’s effective for you and your team.*
 
-![slack-preview]()
+![slack-preview](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/slack-preview.png)
 
 # Keywords
 You can use some keywords in a slack message either to get people’s attention, point them to a specific channel.
@@ -10,27 +8,27 @@ You can use some keywords in a slack message either to get people’s attention,
 ### @channel
 Use this to notify everyone in the channel.
 
-![slack-channel-mention]()
+![slack-channel-mention](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/slack-channel-mention.png)
 
 ### @here
 Notify everyone who is currently online in this channel.
 
-![slack-here]()
+![slack-here](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/slack-here.png)
 
 ### @everyone
 Use in the #general channel to notify everyone in the workspace.
 
-![slack-everyone]()
+![slack-everyone](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/slack-everyone.png)
 
 ### @\<name\>
 Type a person’s name after the @ symbol to notify them.
 
-![slack-name]()
+![slack-name](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/slack-name.png)
 
 ### #\<channel\>
 You can link a channel in a message using the # symbol; useful if you want to point people to a specific channel.
 
-![slack-channel-link]()
+![slack-channel-link](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/slack-channel-link.png)
 
 # Editing Messages
 There are two ways of editing messages sent on slack.
@@ -40,6 +38,8 @@ You can edit the last message sent in a chat by pressing the up-arrow.
 
 ### Context Menu
 You can use the context menu on the top right of the message to select the edit message button.
+
+![slack-context-menu](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/slack-context-menu.png)
 
 # Channels
 ### Open
@@ -75,13 +75,15 @@ This is how you could create the above bullet points:
 # Calling
 You can call individual team members on slack like FaceTime or Google Hangouts using the phone button on the left of the search bar when in your private chat with them.
 
-![slack-call-button]()
+![slack-call-button](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/slack-call-button.png)
 
 # Keyboard Shortcuts
 Slack has a bunch of [keyboard shortcuts](https://get.slack.help/hc/en-us/articles/201374536-Slack-keyboard-shortcuts) but the most useful one is:
 
 ### cmd + k / ctrl + k
 Use this to navigate to a channel or DM or to use Slack’s very powerful search feature.
+
+![slack-search](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/slack-search.png)
 
 # Linking Google Drive
 You can link your own google account to the slack workspace in order to:
