@@ -90,3 +90,10 @@ You can link your own google account to the slack workspace in order to:
 
 # Using Doodle
 You can use @dooblebot to create and share doodle polls in order to find time slots that work for most people.
+
+# Polls
+You can create a poll for voting very easily. They're created with the `/poll` command.
+
+ `/poll "The question?" "Answer 1" "Answer 2" "Answer 3"`.
+
+Be sure to have all the double quotes `"`.
