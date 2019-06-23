@@ -3,6 +3,16 @@ This wiki was made so that the cuHacking organization could have one central sou
 # Markdown
 The wiki uses [Markdown](https://commonmark.org/help/) to process its pages. Please learn how to write in Markdown before you begin editing (again, it isn't hard).
 
+### WIP
+If you're still working on a page, let people know by putting `Work in progress` (styled like that) at the top of the page.
+
+How do you style it like that? Type:
+```
+`Work in progress`
+```
+and it becomes  
+`Work in progress`
+
 # Images
 Using GitHub wiki comes with slight downsides. To display a local image (or any other local files, such as PDFs) in your markdown, it needs to be hosted online. The easiest way to do that is to upload it to the wiki itself! It can be done in a couple of easy steps.
 1. Upload your file to the wiki's repository
