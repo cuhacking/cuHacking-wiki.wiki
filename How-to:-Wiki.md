@@ -30,7 +30,7 @@ Using GitHub wiki comes with slight downsides. To display a local image (or any 
     - Click on your uploaded file
     - Copy the URL from the address bar
 3. Use your image!
-    - Anywhere in the wiki, include your image using Markdown, like this: `![my image](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/myImage.png`
+    - Anywhere in the wiki, include your image using Markdown, like this: `![my image](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/myImage.png)`
 
 # Google Drive
 If you're going to add something from our Drive, make sure that **the permissions are appropriate**. It's important that we keep our information safe from tampering, as the wiki is open to the internet.
