@@ -2,7 +2,7 @@
 
 The cuHacking organization is an official [CUSA club](https://cusahub.ca/campusvibe/group/a89a7547-a041-47b3-904d-8401cc7a367c/54043249-1e76-41d0-9b62-d0d26b99e456). Please take some time to read our [constitution](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/constitution.pdf).
 
-We're comprised of seven teams, each with [our own responsibilities](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/team-responsibilities.pdf).
+We're comprised of seven teams, each with [our own responsibilities](https://docs.google.com/document/d/1cD4cH6yS4vdunPDjY2PbOCsy18Uw1TYXwLwQYPhEobo/).
 
 Be sure to bookmark this wiki for easy access.  
 https://github.com/cuhacking/cuHacking-wiki/wiki
