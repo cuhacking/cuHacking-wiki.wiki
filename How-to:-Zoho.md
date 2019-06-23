@@ -1,7 +1,7 @@
 _Brief overview of how to log in and use Zoho Mail._
 
 ## Introduction
-Some teams have their own accounts. You can find all the cuHacking emails here.
+Some teams have their own accounts. You can find all the cuHacking emails [here](https://docs.google.com/spreadsheets/d/1PnAqQ6T-KWycn5anhSFcyLENLTGmqmiIWSRyXMTHdRE/edit?usp=sharing).
 * Some teams will have personalized aliases for each team member in order to create a more personal relationship between us and sponsors / contacts
 * The inbox is still shared by the team, even with aliases
 
