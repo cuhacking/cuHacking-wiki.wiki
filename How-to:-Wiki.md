@@ -21,6 +21,15 @@ Using GitHub wiki comes with slight downsides. To display a local image (or any 
 3. Use your image!
     - Anywhere in the wiki, include your image using Markdown, like this: `![my image](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/myImage.png`
 
+# Google Drive
+If you're going to add something from our Drive, make sure that **the permissions are appropriate**. It's important that we keep our information safe from tampering, as the wiki is open to the internet.
+
+Rules to go by for permissions:
+- If it's just for the organization, you shouldn't have to change any permissions
+- If it's for a single team only and is sensitive (i.e. Account info) access should only be for members of that team
+- If it's for everyone to see, you should generate a sharable link where people link the link **can only view**
+- Nothing should be editable by everyone
+
 # Gotchas
 - Links break really easily with GitHub wiki. Don't change a page name if you don't have to, and don't change resource file names either
 - The wiki is a place for guides and explanations, not brainstorming and information holding
