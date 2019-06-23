@@ -99,3 +99,28 @@ You can create a poll for voting very easily. They're created with the `/poll` c
  `/poll "The question?" "Answer 1" "Answer 2" "Answer 3"`.
 
 Be sure to have all the double quotes `"`.
+
+# Themes
+Slack lets you personalize the colours of the sidebar. To change your theme:
+1. Press the workspace button in the top left corner and go to `Preferences` (or Press `Cmd + ,`/`Ctrl + ,`)
+
+    ![slack-workspace-button](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/slack-workspace-button.png)  
+    ![slack-preferences-button](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/slack-preferences-button.png)
+
+2. Press `Sidebar`
+
+    ![slack-sidebar-button](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/slack-sidebar-button.png)
+
+3. Scroll down to `Custom Theme`
+
+    ![slack-custom-theme](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/slack-custom-theme.png)
+
+4. Change your colours using the controls, or paste your own colours into the text box.
+
+We've made some themes that match our colour schemes. Copy paste either of these into the text box to use them in Slack.
+
+> **Light Theme**  
+#FAFAFA,#F3F3F3,#7C39BF,#FFFFFF,#D4B7F7,#564F4D,#7DB0E8,#DA0000
+
+> **Dark Theme**  
+#0C0F0A,#31263E,#7C39BF,#FFFFFF,#31263E,#F1F9ED,#7DB0E8,#DA0000
