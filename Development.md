@@ -27,6 +27,7 @@ We also use a variety of tools to help us get our job done.
 - [Typeform](https://github.com/cuhacking/cuHacking-wiki/wiki/Typeform) - Creating custom forms and collecting information
 - [Google App Engine](https://cloud.google.com/appengine/) - Hosting web applications
 - [Firebase](https://firebase.google.com/) - Cloud Database
+- [Postman](https://github.com/cuhacking/cuHacking-wiki/wiki/Postman) - Testing APIs
 
 #### *[Internal access only]*  
 Find the credentials for these accounts [here](https://docs.google.com/document/d/1HE_BMwgbzj_IffZ8ulEDWLI2CZW6pwAkZVQ6i3GZqiw/edit?usp=sharing).
