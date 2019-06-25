@@ -29,6 +29,16 @@ Our basemaps will use either a [light or dark theme](https://www.mapbox.com/maps
 Our custom layers will be featured on top and can feature more colours. What types of colours we’ll use will determine on the identity package produced by the design team at a later time.
 These styles can be applied uniformly across all platforms using built-in functions (themes are expressed as Json) so there won’t be any extra work needed to style our maps.
 
+## Geometry
+
+Each feature (or room) will be represented by a [`GeometryCollection`](http://wiki.geojson.org/GeoJSON_draft_version_6#GeometryCollection) object in GeoJSON. It will contain a single polygon representing the area of the room, and multiple lines to represent the walls with gaps located where doors or other entrances/openings are. When styled, the polygons will be given no outline as that will be displayed using the lines. This is required so that the location of doors are visible on the map.
+
+Certain other features such as water fountains, power outlets(?), and other specific-point features will be represented using the [`Point`](http://wiki.geojson.org/GeoJSON_draft_version_6#Point) type of feature.
+
+An additional Polygon feature will be included to display as the "outline" of the building (depending on which floor is being displayed).
+
+All of these features will be combined into a [`FeatureCollection`](http://wiki.geojson.org/GeoJSON_draft_version_6#FeatureCollection) and each floor will be represented by one feature collection. Each feature collection will be stored in its own geojson file. 
+
 # Development Notes
 
 ### Labeling Upcoming Events (and other labeling things)
