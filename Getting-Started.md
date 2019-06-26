@@ -1,6 +1,6 @@
 **Welcome to the team!** 
 
-The cuHacking organization is an official [CUSA club](https://cusahub.ca/campusvibe/group/a89a7547-a041-47b3-904d-8401cc7a367c/54043249-1e76-41d0-9b62-d0d26b99e456). Please take some time to read our [constitution](https://docs.google.com/document/d/1Q4HTGrFACfCZ9MqFpTgYE52vPbPNJi5wQxbSWzXaxtY/edit?usp=sharing).
+The cuHacking organization is an official [CUSA club](https://cusahub.ca/campusvibe/group/a89a7547-a041-47b3-904d-8401cc7a367c/54043249-1e76-41d0-9b62-d0d26b99e456), come join the club! Also take some time to read our [constitution](https://docs.google.com/document/d/1Q4HTGrFACfCZ9MqFpTgYE52vPbPNJi5wQxbSWzXaxtY/edit?usp=sharing).
 
 We're comprised of seven teams, each with [our own responsibilities](https://docs.google.com/document/d/1cD4cH6yS4vdunPDjY2PbOCsy18Uw1TYXwLwQYPhEobo/).
 
