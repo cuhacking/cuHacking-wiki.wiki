@@ -1,6 +1,6 @@
 [Home](https://github.com/cuhacking/cuHacking-wiki/wiki)  
 [Getting Started](https://github.com/cuhacking/cuHacking-wiki/wiki/Getting-Started)  
-[Roadmap ↗](https://trello.com/b/6fbmSGfq)  
+[Roadmap](https://github.com/cuhacking/cuHacking-wiki/wiki/Roadmap)  
 ~~  
 [Design](https://github.com/cuhacking/cuHacking-wiki/wiki/Design)  
 [dev-team](https://github.com/cuhacking/cuHacking-wiki/wiki/Development)  
