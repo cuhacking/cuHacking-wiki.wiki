@@ -1,6 +1,6 @@
 # CUSA Funding + Non-Tuition Fees
 
-Due to the government’s Student Choice Initiative we can now opt-out of certain student fees, but this can affect our CUSA funding.
+_Due to the government’s Student Choice Initiative we can now opt-out of certain student fees, but this can affect our CUSA funding._
 
 ## CUSA Funding
 
