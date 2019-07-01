@@ -4,12 +4,12 @@ How our roadmap is organized so it’s clear and useful for the cuHacking team. 
 
 ## Goals
 1. easy to parse task state for the entire team
-  - done / in progress / upcoming / blocked
+    - done / in progress / upcoming / blocked
 2. easy to edit for the entire team
-  - everyone should be able to contribute
+    - everyone should be able to contribute
 3. should be useful as a record when looking back on the year
-  - which deadlines were kept / missed
-  - when things occurred
+    - which deadlines were kept / missed
+    - when things occurred
 
 ## Labels
 
