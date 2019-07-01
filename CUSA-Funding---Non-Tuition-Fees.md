@@ -17,7 +17,7 @@ In order to ensure that their funding does not drop, CUSA has made it mandatory 
 
 In order to opt-out of other fees — or make sure that you haven’t opted-out of CUSA’s Clubs and Societies fee — you have to go to [carleton central](https://central.carleton.ca).
 
-![optional-fees](/resources/optional-fees.png)
+![optional-fees](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/optional-fees.png)
 
 Select Optional Non-Tuition Fees, and for **both** semesters select which fees you want to opt-out of.
 
