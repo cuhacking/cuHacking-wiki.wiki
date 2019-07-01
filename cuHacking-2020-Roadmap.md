@@ -26,10 +26,10 @@ Since this tool should be useful for retrospecting it is important that the list
 The lists will be organized into 2 sections:
 
 1. **Notes**
-  - retrospectives
-  - notes
+    - retrospectives
+    - notes
 2. **Months**
-  - (every month)
+    - (every month)
 
 ### Notes
 
