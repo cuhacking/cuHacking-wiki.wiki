@@ -224,8 +224,8 @@ This meeting is important in order to make sure everyone feels like they are par
 
 This meeting should happen as soon as possible – either before or after exams – so that people feel committed to the team; if you wait until after the summer many people will have changed their minds about being on the team because they don’t feel like they were actually part of the team.
 
-[General Meeting 2020 Notes](https://docs.google.com/document/d/1MQnuD46iVW7vw8cC06FgU8jy00UzKyGTPtROIgQoqAo/)
-[General Meeting 2020 Slides](https://docs.google.com/presentation/d/1B6Obh3H8rWlwtwvcSOWMXWQ5l2ozSY_PkuKzdH5rHpI/)
+- [General Meeting 2020 Notes](https://docs.google.com/document/d/1MQnuD46iVW7vw8cC06FgU8jy00UzKyGTPtROIgQoqAo/)
+- [General Meeting 2020 Slides](https://docs.google.com/presentation/d/1B6Obh3H8rWlwtwvcSOWMXWQ5l2ozSY_PkuKzdH5rHpI/)
 
 ## First Directors Meeting
 
