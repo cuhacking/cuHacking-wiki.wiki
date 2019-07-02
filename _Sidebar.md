@@ -2,8 +2,8 @@
 [Getting Started](https://github.com/cuhacking/cuHacking-wiki/wiki/Getting-Started)
 [Roadmap](https://github.com/cuhacking/cuHacking-wiki/wiki/Roadmap)
 ~~  
-[Coleads](https://github.com/cuhacking/cuHacking-wiki/wiki/Coleads)  
-[Design](https://github.com/cuhacking/cuHacking-wiki/wiki/Design)
+[Coleads](https://github.com/cuhacking/cuHacking-wiki/wiki/Coleads) 
+[Design](https://github.com/cuhacking/cuHacking-wiki/wiki/Design) 
 [dev-team](https://github.com/cuhacking/cuHacking-wiki/wiki/Development)
 [Hacker Experience](https://github.com/cuhacking/cuHacking-wiki/wiki/Hacker-Experience)
 [Logistics](https://github.com/cuhacking/cuHacking-wiki/wiki/Logistics)
