@@ -1,8 +1,6 @@
-# cuHacking 2020 Roadmap
+_How our roadmap is organized so it’s clear and useful for the cuHacking team._ [[trello board](https://trello.com/b/6fbmSGfq)].
 
-How our roadmap is organized so it’s clear and useful for the cuHacking team. [[trello board](https://trello.com/b/6fbmSGfq)].
-
-## Goals
+# Goals
 1. easy to parse task state for the entire team
     - done / in progress / upcoming / blocked
 2. easy to edit for the entire team
@@ -11,7 +9,7 @@ How our roadmap is organized so it’s clear and useful for the cuHacking team. 
     - which deadlines were kept / missed
     - when things occurred
 
-## Labels
+# Labels
 
 Since there are various teams on the same board, it makes sense to use labels to show which tasks involve which teams.
 
@@ -19,7 +17,7 @@ Since there will be future / ongoing / completed tasks on the same board, it mak
 
 ![roadmap-labels](https://github.com/cuhacking/cuHacking-wiki/blob/master/resources/roadmap-labels.png)
 
-## Lists
+# Lists
 
 Since this tool should be useful for retrospecting it is important that the lists not become filled too much with since many tasks will be hidden since only 3-5 cards can be shown at a time.
 
@@ -31,16 +29,16 @@ The lists will be organized into 2 sections:
 2. **Months**
     - (every month)
 
-### Notes
+## Notes
 
-#### retrospective notes
+### retrospective notes
 
 This list will be used to write a card every time something occurs that would be useful as a lesson for future years
 
 - It can be when a deadline was missed, you should create a note as to why it was missed and how it could be avoided next time
 If something went really well create a note so that we can continue doing the right things
 
-#### notes
+### notes
 
 This list will be used to write cards with stray thoughts that relate to the roadmap, but are not yet concrete. Consider this the miscellaneous list.
 
