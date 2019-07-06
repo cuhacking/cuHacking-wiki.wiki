@@ -43,6 +43,6 @@ Rules to go by for permissions:
 
 # Gotchas
 - Links break really easily with GitHub wiki. Don't change a page name if you don't have to, and don't change resource file names either
-- The wiki is a place for guides and explanations, not brainstorming and information holding
+- The wiki is a place for guides and explanations, not brainstorming
   - If you have some information people need to collaborate on, put it in a google doc and link to it from the wiki
-- Don't nest pages more than one click from a page in the sidebar. There's no sitemap so it becomes difficult to go back and forth
+- Don't nest pages further than one click from a page in the sidebar. There's no sitemap so it becomes difficult to go back and forth
