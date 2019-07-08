@@ -1,4 +1,4 @@
-# Our design process and system (language)
+# Our design process and system
 
 For reference to the brand guide please visit [link](https://)
 
@@ -60,7 +60,7 @@ For reference to the brand guide please visit [link](https://)
 
 ---
 
-# The design system (language) Coming soon ...
+# The design system Coming soon ...
 
 ## UI Library
 
