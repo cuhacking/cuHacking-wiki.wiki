@@ -8,7 +8,7 @@ This year we will be designing all the graphics, swag, marketing, and, web pages
 
 ## ∆ Who are we? 
 
-### Designers. Artists. Developers. Musicians. Cool people. We care about DETAILS. Computer Science students
+### Designers. Artists. Developers. Cool people. We care about DETAILS. Computer Science students
 
 ---
 
@@ -53,8 +53,8 @@ If you wanna learn more check out our [design guide](https://cuhacking.wiki.wiki
   - [Omar Garcia](https://omargarcia.io)
 
 ### Designers
-  - [Cara Swab](https://)
-  - [Ece Ayaikan](https://)
+  - Cara Swab
+  - Ece Yaykiran
 
 --- 
 
