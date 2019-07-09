@@ -1,4 +1,9 @@
+`Work in progress`
+
 **[project: Ditto](https://github.com/cuhacking/cuHacking-admin)**
+
+---
+
 Ditto is the currently unavailable Admin console used for day-of operations/control. Statistics and other more advanced features may be included, but are not yet being discussed
 
 ## Content
@@ -12,7 +17,3 @@ If, during check in or during the event, something goes wrong with a hackers inf
 
 ### Hacker Stats
 Possible features might also include a method by which we can perform statistical queries on the database to check different processes (such as who has checked in for food from what groups, etc) but these have yet to be fully planned.
-
-
----
-`Work in progress`
