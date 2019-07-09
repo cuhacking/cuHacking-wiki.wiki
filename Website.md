@@ -39,3 +39,8 @@ Photos, projects, videos, etc. from cuHacking 2019. We can also include quotes f
 
 ### Contact Us
 General contact information: email, social media links, Code of Conduct, email input box for email updates (again).
+
+### Hacker Account Creation
+This is the first step in the application process. Aspiring hackers will have create an account for the entire cuHacking platform. This account will be used during the application process, and if they are accepted - to manage a Hacker's access to [Articuno](https://github.com/cuhacking/cuHacking-wiki/wiki/Dashboard) (the Hacker dashboard) and [Latios/Latias] (https://github.com/cuhacking/cuHacking-wiki/wiki/Mobile-App) (the mobile apps). 
+
+When applications first open, the website will have a large 'Apply to cuHacking 2020' button that will lead to account creation, and then to the rest of the application process. Once they are accepted, that same account will be used for registration and _potentially_ team management/creation on the dashboard. 
