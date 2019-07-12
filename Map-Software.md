@@ -52,3 +52,15 @@ Mapbox handles all label drawing for us, so when we display our “featured” m
 Other than being able to zoom and pan around the map, it would be nice to allow the user to tap/click on rooms on the map to view a popup showing more information, such as upcoming events in that room, or any other details.
 
 [Maps can be set up to handle on click events](https://docs.mapbox.com/mapbox-gl-js/example/polygon-popup-on-click/).
+
+### Floor Selection
+
+In order to allow users to select which floor they'd like to view, we will provide a overlaid selection bar on the top right-hand side of the map view. The selection bar will just be a vertical stack of "buttons" that the user can tap to toggle which floor is currently visible. 
+
+On the technical side, each floor will be stored as a Feature Collection (as outlined in the Geometry section) in its own `.geojson` file. These feature collections will be displayed through Mapbox as a layer. When the user selects another floor to view, the active layer will be removed (or hidden, depending on which one is more performant) and then the selected floor's layer will be added/made visible. 
+
+Currently we will only need to handle displaying 4 different floors, but our code should be able to handle any arbitrary number of floors should we ever need to add/remove floors or display other floorplans (such as the tunnel layouts) which would have different floor selection considerations. 
+
+At this point in time (mid-July) we won't worry about the quality of our selection bar's aesthetics, or the aesthetics of the floor plans. All we need is to be able to load floor plans and switch between several of them.
+
+Another thing to take into consideration when determining how to load the `.geojson` files into the map is that these `.geojson` files will need to be able to be updated dynamically in the future, so they should be loaded from the filesystem, rather than strictly hardcoded into the app (that way the app could download new data and replace the data stored in the filesystem). The actual downloading/replacing does not need to be implemented yet, as we don't have the API endpoints to work with, but designing the app with this in mind will make work easier down the line. 
