@@ -17,7 +17,7 @@ A blog/feed type post system, with the countdown for time left for hacking at th
 It would be cool if the countdown could be fixed to the navigation bar once moved out of view.
  
 ### Profile
-Once logged in users can see their QR Badge, team information, and any personal mini-event information.
+Once logged in users can see their QR Badge, team information, and any personal mini-event information. 
 
 ### Schedule
 The schedule for the 24-hour should be available in a tabulated version. Users can click on any event to find more details for the event. Logged in (and accepted) users can also favourite events so that they can be filtered into a short list and receive a push notification if signed into the app.
@@ -26,7 +26,9 @@ The schedule for the 24-hour should be available in a tabulated version. Users c
 An interactive map for hackers to navigate the campus and the Richcraft Hall. This will also indicate the rooms to which hackers have access to. Clicking a room will show more details including all the events scheduled in the room. 
 
 ### [Frill] Hardware Checkout
-`WIP....`
+`WIP...`
 
+### [Frill] Mini-events
+`WIP...`
 
 
