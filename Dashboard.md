@@ -1,9 +1,7 @@
-**[project: Articuno]()**
+**[project: Articuno](https://github.com/cuhacking/cuHacking-dashboard)**
 
 ---
-The dashboard will be available at [https://live.cuhacking.com](https://live.cuhacking.com). From here hackers can take advantage of a few additional services provided by the hackathon including announcements and an interactive map of the location.
-
-This dashboard should be available a few weeks before the hackathon starts.
+The dashboard will be available at [https://live.cuhacking.com](https://live.cuhacking.com). From here, hackers can take advantage of a few additional services provided by the hackathon including announcements and an interactive map of the location.
 
 # Content
 The content is split into two stages, before the event and a week before/during the event.
