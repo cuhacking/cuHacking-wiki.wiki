@@ -1,19 +1,31 @@
-`Work in progress`
-
 **[project: Ditto](https://github.com/cuhacking/cuHacking-admin)**
 
 ---
 
-Ditto is the currently unavailable Admin console used for day-of operations/control. Statistics and other more advanced features may be included, but are not yet being discussed
+Ditto is an administration console used for operations/control of our data. Statistics and other more advanced features may be developed for post event data collection.
 
-## Content
-### Notifications and Events
+The Admin Console will take care of the tasks bellow.
+
+# Account Management
+The admin console will have the ability to create/edit/delete user data and list users that are currently in the database. This could include changing a users food group, editing a user's team, etc.
+
+#### Functions
+- Create account
+- Accept account to hackathon
+- Generate a paper badge (PDF) for an account, so it may be given to a hacker
+- View internal hacker information
+  - Information that was provided in their application, or generated info (food group, team, etc.)
+
+# Event Management
 The hackathon will have event schedule information and notifications being sent to hackers throughout the event, the admin console will have the ability to update this data and inform the backend that it should notify users.
 
-### Hacker information
+#### Functions
+- Add/Remove/Edit events
+- Create scheduled announcements
+- Broadcast announcements
 
-If, during check in or during the event, something goes wrong with a hackers information or we have a hacker that is not in our database, the admin console will have the ability to create/edit/delete user data and list users that are currently in the database. This could include changing a users food group, de/re registering a user, etc.
-
-
-### Hacker Stats
+# `WIP` Data Management
 Possible features might also include a method by which we can perform statistical queries on the database to check different processes (such as who has checked in for food from what groups, etc) but these have yet to be fully planned.
+
+#### Functions
+- Query for accounts (match all criteria or match any criteria)
