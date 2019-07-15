@@ -1,24 +1,34 @@
 **[project: Articuno]()**
 
 ---
-The dashboard available at [https://live.cuhacking.com](https://live.cuhacking.com) is a subdomain of cuHacking website. From here hackers can take advantage of a few additional services provided by the hackathon including a history of past announcements and an interactive map of the location.
+The dashboard will be available at [https://live.cuhacking.com](https://live.cuhacking.com). From here hackers can take advantage of a few additional services provided by the hackathon including announcements and an interactive map of the location.
 
 This dashboard should be available a few weeks before the hackathon starts.
 
 # Content
-### Time Remaining
-After the hackathon starts, the timer in format "HH:MM:SS" will start indicating the time remaining for hackathon. This will be a fixed display on the site and will motivate the hackers about hackathon's time-frame.
+The content is split into two stages, before the event and a week before/during the event.
 
-### Announcements
-A history of all the announcements is listed here. All the announcements should be shown with the time it was delivered. 
+## Pre-event
+This stage will simply have a countdown to the event.
+
+## A week before the event
+The actual Dashboard. Split into a couple sections which can be reached by visiting different tabs.
+
+### (Home) Updates/Announcements
+A blog/feed type post system, with the countdown for time left for hacking above it.  
+It would be cool if the countdown could be fixed to the navigation bar once moved out of view.
  
+### Profile
+Once logged in users can see their QR Badge, team information, and any personal mini-event information.
+
 ### Schedule
-The schedule for the 24-hour should be available in a tabulated version. The user can click on any event to find more details for the event.
+The schedule for the 24-hour should be available in a tabulated version. Users can click on any event to find more details for the event. Logged in (and accepted) users can also favourite events so that they can be filtered into a short list and receive a push notification if signed into the app.
 
 ### Map
-An interactive map for hackers to navigate the campus and the Richcraft Hall. This will aslo indicate the rooms to which hackers have access to. Clicking a room will show more details including all the events scheduled in the room. 
+An interactive map for hackers to navigate the campus and the Richcraft Hall. This will also indicate the rooms to which hackers have access to. Clicking a room will show more details including all the events scheduled in the room. 
 
-
+### [Frill] Hardware Checkout
+`WIP....`
 
 
 
