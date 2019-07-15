@@ -13,7 +13,7 @@ This stage will simply have a countdown to the event.
 The actual Dashboard. Split into a couple sections which can be reached by visiting different tabs.
 
 ### (Home) Updates/Announcements
-A blog/feed type post system, with the countdown for time left for hacking above it.  
+A blog/feed type post system, with the countdown for time left for hacking at the top of the page.  
 It would be cool if the countdown could be fixed to the navigation bar once moved out of view.
  
 ### Profile
