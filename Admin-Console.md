@@ -27,5 +27,7 @@ The hackathon will have event schedule information and notifications being sent 
 # `WIP` Data Management
 Possible features might also include a method by which we can perform statistical queries on the database to check different processes (such as who has checked in for food from what groups, etc) but these have yet to be fully planned.
 
+Application acceptances will be done through the Admin Console's data management.
+
 #### Functions
 - Query for accounts (match all criteria or match any criteria)
