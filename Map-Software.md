@@ -31,13 +31,11 @@ These styles can be applied uniformly across all platforms using built-in functi
 
 ## Geometry
 
-Each feature (or room) will be represented by a [`GeometryCollection`](http://wiki.geojson.org/GeoJSON_draft_version_6#GeometryCollection) object in GeoJSON. It will contain a single polygon representing the area of the room, and multiple lines to represent the walls with gaps located where doors or other entrances/openings are. When styled, the polygons will be given no outline as that will be displayed using the lines. This is required so that the location of doors are visible on the map.
+Each floor will be represented using three layers: a FillLayer, a LineLayer, and a SymbolLayer. The FillLayer will represent the area of each room and hallway. The LineLayer will represent the walls of each room (as well as the doors, where there is a gap in the lines). The SymbolLayer will represent specific *points* of interest such as water fountains. 
 
-Certain other features such as water fountains, power outlets(?), and other specific-point features will be represented using the [`Point`](http://wiki.geojson.org/GeoJSON_draft_version_6#Point) type of feature.
+To keep the dataset as simple as possible, all the data for each floor and each layer will be stored as a single [`FeatureCollection`](http://wiki.geojson.org/GeoJSON_draft_version_6#FeatureCollection) where each feature has a property that specifies which floor the feature belongs to. When the layer is displayed on the map (via the floor selector), the layer can simply filter for the floor number that is required and then filter for the type of feature required (i.e. MultiPolygon, MultiLineString, or Point features).
 
 An additional Polygon feature will be included to display as the "outline" of the building (depending on which floor is being displayed).
-
-All of these features will be combined into a [`FeatureCollection`](http://wiki.geojson.org/GeoJSON_draft_version_6#FeatureCollection) and each floor will be represented by one feature collection. Each feature collection will be stored in its own geojson file. 
 
 # Development Notes
 
