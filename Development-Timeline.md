@@ -13,6 +13,7 @@ By the end of August we should have:
 - Sign in and Profile display on **Articuno**
 - Sign in and Profile display on **Latias & Latios**
 - **Magneton:** Account Management (registration, password reset, etc.), Application, and Profile API
+- Map Management feature on **Ditto**
 - Account Management feature on **Ditto**
 
 # September
