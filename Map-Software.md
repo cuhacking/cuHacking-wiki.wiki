@@ -37,6 +37,19 @@ To keep the dataset as simple as possible, all the data for each floor and each 
 
 An additional Polygon feature will be included to display as the "outline" of the building (depending on which floor is being displayed).
 
+### Feature Properties
+`fid` : A unique id for the feature  
+`floor` : Which floor the feature belongs to (`1`, `2`, or `3`)
+
+#### Rooms (MultiPolygon/MultiLineString)
+`type` : The type of element the feature represents (one of `"room"`, `"hallway"`, `"washroom"`, `"stairs"`, `"elevator"`, `null`)  
+`room` : The number of the room, also used to identify this room when cross-referencing with event data
+`availability` : Whether this room is available, or `null`
+
+#### Points of interest (Points)
+`type` : What type of point this is (one of `"water"`, `"food"`, `"sponsor"`)  
+`name` : Applies to sponsors. The name that will be used to display on the map, as well as identify the sponsor (for displaying a themed icon, or something)
+
 # Development Notes
 
 ### Labeling Upcoming Events (and other labeling things)
@@ -55,10 +68,14 @@ Other than being able to zoom and pan around the map, it would be nice to allow 
 
 In order to allow users to select which floor they'd like to view, we will provide a overlaid selection bar on the top right-hand side of the map view. The selection bar will just be a vertical stack of "buttons" that the user can tap to toggle which floor is currently visible. 
 
-On the technical side, each floor will be stored as a Feature Collection (as outlined in the Geometry section) in its own `.geojson` file. These feature collections will be displayed through Mapbox as a layer. When the user selects another floor to view, the active layer will be removed (or hidden, depending on which one is more performant) and then the selected floor's layer will be added/made visible. 
+On the technical side, the full data set for the building will be stored as a Feature Collection (as outlined in the Geometry section) in a `.geojson` file. Each feature has a `floor` property which indicates which floor the feature belongs to. When the user selects another floor, we can simply filter the features in the layer which will hide/show only the features that we want. The `.geojson` file will be loaded as a `GeoJsonSource` which can then be used for multiple layers. There will be 3 layers: a FillLayer, a LineLayer, and a SymbolLayer. Each layer will eventually filter for only the matching type of geometry (MultiPolygon, MultiLineString, and Points, respectively) but for now, we will start with only a FillLayer and LineLayer using all of the polygon data that we have.
 
-Currently we will only need to handle displaying 4 different floors, but our code should be able to handle any arbitrary number of floors should we ever need to add/remove floors or display other floorplans (such as the tunnel layouts) which would have different floor selection considerations. 
+Currently we will only need to handle displaying 3 different floors, but our code should be able to handle any arbitrary number of floors should we ever need to add/remove floors or display other floorplans (such as the tunnel layouts) which would have different floor selection considerations. 
 
 At this point in time (mid-July) we won't worry about the quality of our selection bar's aesthetics, or the aesthetics of the floor plans. All we need is to be able to load floor plans and switch between several of them.
 
-Another thing to take into consideration when determining how to load the `.geojson` files into the map is that these `.geojson` files will need to be able to be updated dynamically in the future, so they should be loaded from the filesystem, rather than strictly hardcoded into the app (that way the app could download new data and replace the data stored in the filesystem). The actual downloading/replacing does not need to be implemented yet, as we don't have the API endpoints to work with, but designing the app with this in mind will make work easier down the line. 
+Another thing to take into consideration when determining how to load the `.geojson` file into the map is that these `.geojson` file will need to be able to be updated dynamically in the future, so they should be loaded from the filesystem, rather than strictly hardcoded into the app (that way the app could download new data and replace the data stored in the filesystem). The actual downloading/replacing does not need to be implemented yet, as we don't have the API endpoints to work with, but designing the app with this in mind will make work easier down the line. 
+
+## Room Availability
+
+Rooms can be marked as being (un)available independently of the type of the room. This provides more flexibility in styling the map to better convey that a room might be "temporarily unavailable". This will be set as one of the properties in the feature. 
