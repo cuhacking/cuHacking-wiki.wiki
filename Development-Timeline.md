@@ -1,3 +1,12 @@
+Just to remind you what the project names mean.
+
+**Snorlax**  -> Main Website  
+**Articuno** -> Dashboard  
+**Latias**   -> Android app  
+**Latios**   -> iOS app  
+**Magneton** -> API  
+**Ditto**    -> Admin Console
+
 # July
 By the end of July we should have:
 - Placeholder/promotion websites up for **Snorlax** and **Articuno**.
@@ -14,7 +23,6 @@ By the end of August we should have:
 - Sign in and Profile display on **Latias & Latios**
 - **Magneton:** Account Management (registration, password reset, etc.), Application, and Profile API
 - Map Management feature on **Ditto**
-- Account Management feature on **Ditto**
 
 # September
 By the end of September we should have:
@@ -22,7 +30,8 @@ By the end of September we should have:
 - Updates feature and Schedule feature done on **Articuno**
 - Updates feature and Schedule feature done on **Latias & Latios**
 - Announcements API and Schedule API done on **Magneton**
-- Event Management feature on **Ditto**
+- Account Management feature on **Ditto**
+- *Event Management feature on **Ditto**
 
 # October
 **All non-frill features should be complete by the end of October**
@@ -38,3 +47,6 @@ By the end of September we should have:
 
 
 # January
+
+---
+_* Tenative_
