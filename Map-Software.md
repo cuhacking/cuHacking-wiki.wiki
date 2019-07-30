@@ -39,16 +39,18 @@ An additional Polygon feature will be included to display as the "outline" of th
 
 ### Feature Properties
 `fid` : A unique id for the feature  
-`floor` : Which floor the feature belongs to (`1`, `2`, or `3`)
+`floor` : Which floor the feature belongs to (`1`, `2`, or `3`)  
+`available` : Whether this feature is available for use during the hackathon (`true`, `false`)  
+`label` : Whether to display a text label for this feature  
+`symbolize` : Whether to display an image symbol for this feature
+`name` : The name to use when displaying a label
 
 #### Rooms (MultiPolygon/MultiLineString)
 `type` : The type of element the feature represents (one of `"room"`, `"hallway"`, `"washroom"`, `"stairs"`, `"elevator"`, `null`)  
-`room` : The number of the room, also used to identify this room when cross-referencing with event data
-`availability` : Whether this room is available, or `null`
+`room` : The number of the room, also used to identify this room when cross-referencing with event data  
 
 #### Points of interest (Points)
 `type` : What type of point this is (one of `"water"`, `"food"`, `"sponsor"`)  
-`name` : Applies to sponsors. The name that will be used to display on the map, as well as identify the sponsor (for displaying a themed icon, or something)
 
 # Development Notes
 
