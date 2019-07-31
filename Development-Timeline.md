@@ -11,7 +11,7 @@ Just to remind you what the project names mean.
 By the end of July we should have:
 - Placeholder/promotion websites up for **Snorlax** and **Articuno**.
 - **Magneton** should have the Newsletter feature complete along with unit tests and authentication.
-- **Latias & Latios** should be done with the Map feature.
+- **Latias & Latios** should be done with the prototype Map feature.
 - **Ditto** should have a skeleton complete.
 
 # August
