@@ -41,7 +41,7 @@ By the end of September we should have:
 **Nov 26:** Event test run
 
 # December
-**Dec 10:** Launch mobile apps
+**TBD** Launch mobile apps
 
 
 
