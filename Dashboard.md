@@ -17,7 +17,10 @@ A blog/feed type post system, with the countdown for time left for hacking at th
 It would be cool if the countdown could be fixed to the navigation bar once moved out of view.
  
 ### Profile
-Once logged in users can see their QR Badge, team information, and any personal mini-event information. 
+Once logged in users can see their QR Badge, team information, and any personal mini-event information. They can also join a team through this interface.
+
+### Teams
+Here hackers will be able to see what project each team is working on.
 
 ### Schedule
 The schedule for the 24-hour should be available in a tabulated version. Users can click on any event to find more details for the event. Logged in (and accepted) users can also favourite events so that they can be filtered into a short list and receive a push notification if signed into the app.
