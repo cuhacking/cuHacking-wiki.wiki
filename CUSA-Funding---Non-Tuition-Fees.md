@@ -23,9 +23,9 @@ Select Optional Non-Tuition Fees, and for **both** semesters select which fees y
 
 Make sure the checkbox beside the following fees are **unselected** since this will cause us to get less money when we apply for funding.
 
-- *Student Life and Success Programs*
-- *Student Opportunities and Space*
-- *Clubs & Societies*
+- **Student Life and Success Programs**
+- **Student Opportunities and Space**
+- **Clubs & Societies**
 
 For more information about optional non-tuition fees, see this [page](https://carleton.ca/studentaccounts/tuition-fees/optional-non-tuition-fees/) from Carleton.
 
