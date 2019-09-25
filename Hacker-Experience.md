@@ -5,7 +5,11 @@
 * Andrew Garneau
 * Matthew MacRae-Bovell
 * Christopher Grant
-* Ahmed
+* Ahmed Asif
 * Sam Tripp
+* Ben Mask
+* Justin Tran
+* Eren Sulutas
+* Jalena Lee
 
 `Work in progress`
