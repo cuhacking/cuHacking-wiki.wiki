@@ -2,7 +2,7 @@
 
 ---
 ## Our Members
-* Andrew Garneau
+* Andrew Garneau [Team Lead]
 * Matthew MacRae-Bovell
 * Christopher Grant
 * Ahmed Asif
