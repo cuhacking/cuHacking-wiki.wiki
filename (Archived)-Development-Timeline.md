@@ -30,8 +30,6 @@ By the end of September we should have:
 - Updates feature and Schedule feature done on **Articuno**
 - Updates feature and Schedule feature done on **Latias & Latios**
 - Announcements API and Schedule API done on **Magneton**
-- Account Management feature on **Ditto**
-- *Event Management feature on **Ditto**
 
 # October
 **All non-frill features should be complete by the end of October**
