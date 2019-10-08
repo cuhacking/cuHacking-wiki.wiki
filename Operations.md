@@ -12,7 +12,7 @@ The CUHacking 2020 Operations team is responsible for:
 
 **Vishal Ghaie - _Team Lead_**
 
-**Anoushka - _Team Member_**
+**Anoushka Singhal - _Team Member_**
 
 **David Casciano - _Team Member_**
 
