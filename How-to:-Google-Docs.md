@@ -33,3 +33,5 @@ If you want to assign a task to someone using comments you can write their email
 
 <img width="292" alt="Screen Shot 2019-10-24 at 10 35 43 PM" src="https://user-images.githubusercontent.com/47697467/67538943-aa18b880-f6ae-11e9-83d7-3dd91d69f7ad.png">
 
+---
+Originally written by Federico Naranjo
