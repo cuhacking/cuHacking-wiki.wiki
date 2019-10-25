@@ -13,5 +13,5 @@ Check out our "How to:" guides to learn about the different tools we use to orga
 - [How to: Wiki](https://github.com/cuhacking/cuHacking-wiki/wiki/How-to:-Wiki)
 - [How to: Zoho](https://github.com/cuhacking/cuHacking-wiki/wiki/How-to:-Zoho)
 - [How to: Google Docs](https://github.com/cuhacking/cuHacking-wiki/wiki/How-to:-Google-Docs)
-- [How to: Google Docs](https://github.com/cuhacking/cuHacking-wiki/wiki/How-to:-Google-Sheets)
+- [How to: Google Sheets](https://github.com/cuhacking/cuHacking-wiki/wiki/How-to:-Google-Sheets)
 - [CUSA Funding + Non-Optional Tuition Fees](https://github.com/cuhacking/cuHacking-wiki/wiki/CUSA-Funding---Non-Tuition-Fees)
