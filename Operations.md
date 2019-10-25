@@ -17,6 +17,3 @@ The CUHacking 2020 Operations team is responsible for:
 **David Casciano - _Team Member_**
 
 **Omar Chaaban - _Team Member_**
-
----
-`Work in progress`
