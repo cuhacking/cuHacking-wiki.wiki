@@ -43,3 +43,5 @@ This comes up a lot when comparing one value to a range such as using the Counti
 # Filters
 You can use filters on a table to sort and view data easily, for example if you were looking at applicant data but you only wanted participants’ information you could filter out those that were not accepted.
 
+---
+Originally written by Federico Naranjo
