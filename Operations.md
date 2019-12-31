@@ -11,8 +11,9 @@ The CUHacking 2020 Operations team is responsible for:
 ___
 Email Templates:
 * [Asking a Professor to Judge](https://github.com/cuhacking/cuHacking-wiki/wiki/Email-Template---Inviting-a-Professor-to-Judge)
+* [Asking a High School for Judges](https://github.com/cuhacking/cuHacking-wiki/wiki/Email-Template---Soliciting-a-High-School-for-Judges)
 
-———
+___
 
 **Vishal Ghaie - _Team Lead_**
 
