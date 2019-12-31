@@ -8,6 +8,10 @@ The CUHacking 2020 Operations team is responsible for:
 * Maintaining this Wiki
 * Managing the CCR (co-curricular record)
 
+___
+Email Templates:
+* [Asking a Professor to Judge](https://github.com/cuhacking/cuHacking-wiki/wiki/Email-Template---Inviting-a-Professor-to-Judge)
+
 ———
 
 **Vishal Ghaie - _Team Lead_**
